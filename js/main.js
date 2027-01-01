@@ -627,7 +627,7 @@ function buildContactCard(link) {
 function buildResumeCard() {
   const card = document.createElement("a");
   card.className = "contact-card contact-card--resume sound-action";
-  card.href = siteData.contact.resumePath || "assets/docs/Muzammiliftikhar24.pdf";
+  card.href = siteData.contact.resumePath || "assets/docs/Muzammil_Iftikhar_Resume.pdf";
   card.download = "";
   card.target = "_blank";
   card.rel = "noreferrer";

@@ -334,7 +334,7 @@ window.siteData = {
     linkedin: "https://www.linkedin.com/in/muzammili1/",
     github: "https://github.com/MuzammilIftikhar-1",
     discord: "https://discord.com/users/muzammil_iftikhar",
-    resumePath: "assets/docs/Muzammiliftikhar24.pdf",
+    resumePath: "assets/docs/Muzammil_Iftikhar_Resume.pdf",
     links: [
       {
         key: "linkedin",
