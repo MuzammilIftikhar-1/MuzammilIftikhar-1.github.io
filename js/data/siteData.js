@@ -144,20 +144,6 @@ window.siteData = {
   // Optional links can be stored here for your notes, but the current design does not show them.
   projects: [
     {
-      title: "VR Shooting Range",
-      category: "Unreal Engine Projects",
-      featured: true,
-      tags: "Unreal Engine | Blueprint | VR",
-      description:
-        "A VR shooting range project made in Unreal Engine 5.4. It includes basic weapon handling, shooting mechanics, grenades, and smoke grenades. I focused on making the weapon interaction feel responsive in VR, along with aiming, throwing, and practicing inside a simple shooting range environment using Blueprints.",
-      videoPath: "assets/videos/VR Shooting.mp4",
-      videoAvailable: true,
-      thumbnailPath: "assets/images/project-thumbnails/vr_shooting_1.webp",
-      imagePaths: ["assets/images/project-thumbnails/vr_shooting_1.webp"],
-      links: [],
-    },
-
-    {
       title: "VR Drone Destruction Prototype",
       category: "Unreal Engine Projects",
       tags: "Unreal Engine 5.4 | Blueprints | VR Prototype | Drone Controller | Collision System | Destruction Mechanic | Keyboard Input",
