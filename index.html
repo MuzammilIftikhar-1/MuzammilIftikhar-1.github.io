@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Muzammil Iftikhar | Unreal Engine Game Developer &amp; Technical QA</title>
-  <meta name="description" content="Portfolio of Muzammil Iftikhar. Specialized in Unreal Engine Blueprints, AI Behavior Trees, and Technical QA testing for PC and VR.">
+  <meta name="description" content="Portfolio of Muzammil Iftikhar. Unreal Engine developer in Portugal: gameplay, enemy AI and VR, with technical QA.">
 
   <!-- Open Graph / LinkedIn / Discord Preview Embeds -->
   <meta property="og:type" content="website">
@@ -25,806 +25,186 @@
   <link rel="canonical" href="https://muzammiliftikhar-1.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.min.css?v=2.3">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css?v=3">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <b><a href="#main">Muzammil Iftikhar</a></b>
+  <nav aria-label="Main"><a class="x" href="#bloodsmith">Bloodsmith</a><a class="x" href="#experience">Experience</a><a href="#projects">Projects</a><a class="x" href="#services">Services</a><a class="x" href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-  <!-- Navigation Bar -->
-  <header class="site-header">
-    <div class="container header-container">
-      <a href="#hero" class="brand-logo">
-        <span class="logo-accent">&lt;</span>Muzammil<span class="logo-accent">/&gt;</span>
-      </a>
-      <nav class="main-nav">
-        <ul class="nav-links">
-          <li><a href="#about">Developer Profile</a></li>
-          <li><a href="#commercial-work">Studio Work</a></li>
-          <li><a href="#personal-projects">Personal Projects</a></li>
-          <li><a href="#skills">Core Expertise</a></li>
-          <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
-        </ul>
-      </nav>
+<main id="main">
+  <section class="band hero"><div class="in">
+    <div>
+      <h1>Unreal Engine developer for gameplay, enemy AI and VR</h1>
+      <p class="lead">I build combat, AI and interaction systems, mainly in Blueprints with supporting C++, and I test what I build.</p>
+      <div class="row"><a class="btn go" href="#projects">See projects</a><a class="btn" href="#contact">Contact me</a><a class="btn" href="assets/docs/Muzammil_Iftikhar_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></div>
+      <p class="note">Based in Leiria, Portugal. Available for jobs and freelance projects.</p>
     </div>
-  </header>
-
-  <main>
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-      <div class="container hero-container">
-        <div class="hero-content">
-          <div class="hero-badge">Game Developer &amp; Technical QA Specialist</div>
-          <h1 class="hero-title">
-            Crafting Immersive Gameplay &amp; Ensuring Robust Quality in <span class="text-gradient">Unreal Engine</span>
-          </h1>
-          <p class="hero-subtitle">
-            Specialized in Unreal Engine visual scripting (Blueprints) and gameplay architectures. I bridge the gap between building complex mechanics and conducting rigorous manual testing to ensure performant, bug-free, and combat-ready experiences.
-          </p>
-          <div class="hero-actions">
-            <a href="#commercial-work" class="btn btn-primary">View Shipped Studio Work</a>
-            <a href="#personal-projects" class="btn btn-outline">Explore Personal Projects</a>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="avatar-wrapper">
-            <div class="avatar-glow"></div>
-            <img src="assets/images/profile.jpg" alt="Muzammil Iftikhar - Game Developer" class="hero-avatar">
-          </div>
-        </div>
+    <div class="demo">
+      <canvas tabindex="0" role="img" aria-label="Top-down demo of an enemy that patrols, chases, attacks and searches for the player. Move the player with the pointer or arrow keys."></canvas>
+      <div class="tree">
+        <span class="sel">Selector</span><span class="stem"></span>
+        <ol><li class="hot">Attack</li><li class="hot">Chase</li><li>Investigate</li><li class="on">Patrol</li></ol>
+        <p>Nothing in sight. The enemy follows its patrol route.</p>
+        <p class="hint">Move over the room, or use the arrow keys, to play as the target.</p>
       </div>
-    </section>
+    </div>
+  </div></section>
 
-    <!-- Developer Profile Section (About Me) -->
-    <section id="about" class="about-section">
-      <div class="container">
-        <div class="section-header full-width-header">
-          <span class="section-tag">About Me</span>
-          <h2 class="section-title">Developer Profile</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-card-wrapper">
-            <div class="tech-spec-card">
-              <div class="spec-header">
-                <span class="spec-dot dot-red"></span>
-                <span class="spec-dot dot-yellow"></span>
-                <span class="spec-dot dot-green"></span>
-                <span class="spec-title">gameplay_spec.json</span>
-              </div>
-              <div class="spec-body">
-                <div class="spec-line"><span class="spec-key">"primary_engine"</span>: <span class="spec-str">"Unreal Engine 5"</span>,</div>
-                <div class="spec-line"><span class="spec-key">"core_scripting"</span>: <span class="spec-val-highlight">"Blueprints (Primary)"</span>,</div>
-                <div class="spec-line"><span class="spec-key">"systems_code"</span>: <span class="spec-str">"C++ (Supporting)"</span>,</div>
-                <div class="spec-line"><span class="spec-key">"ai_architecture"</span>: <span class="spec-str">"Behavior Trees &amp; Blackboards"</span>,</div>
-                <div class="spec-line"><span class="spec-key">"studio_contribution"</span>: <span class="spec-str">"ACEDIA"</span>,</div>
-                <div class="spec-line"><span class="spec-key">"featured_game"</span>: <span class="spec-str">"Bloodsmith (On Steam)"</span>,</div>
-                <div class="spec-line"><span class="spec-key">"education"</span>: <span class="spec-str">"Master's in Digital Games (in progress)"</span></div>
-              </div>
-              <div class="spec-footer">
-                <div class="spec-stat">
-                  <span class="stat-number">14+</span>
-                  <span class="stat-label">Enemy Types</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="stat-number">8</span>
-                  <span class="stat-label">AI Logic Vars</span>
-                </div>
-                <div class="spec-stat">
-                  <span class="stat-number">UE5</span>
-                  <span class="stat-label">Production</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="about-text">
-            <h3>Hi, I'm Muzammil Iftikhar</h3>
-            <p>
-              I am a dedicated Game Developer and Technical QA Specialist whose primary expertise centers on <strong>Unreal Engine Blueprints</strong>, supported by robust <strong>C++</strong> engineering capabilities. My workflow focuses on rapid prototyping, clean modular gameplay architecture, and rigorous testing to ensure production-ready mechanics.
-            </p>
-            <p>
-              Throughout my past contributions at game development studios—including production work with studio <strong>ACEDIA</strong> on their dark fantasy action title <strong>Bloodsmith</strong>—I not only engineered extensive enemy artificial intelligence but also conducted thorough QA testing on fast-paced combat loops, collision logic, and advanced traversal systems.
-            </p>
-            <p>
-              I manage my development and debugging cycles professionally using GitHub Projects and Backlogs, ensuring bugs are systematically documented and resolved. I also leverage AI tools and LLMs to evaluate generated content, identify edge cases, and streamline my technical workflows.
-            </p>
-            <p class="about-education">
-              I am currently studying for a Master's in Digital Games Development at the Polytechnic Institute of Leiria, building on my Bachelor's in Game Design and Production.
-            </p>
-            <div class="about-highlights">
-              <div class="highlight-item">
-                <span class="highlight-val">Primary Focus</span>
-                <span class="highlight-lbl">Unreal Engine Blueprints &amp; Technical QA</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-val">Bug Tracking</span>
-                <span class="highlight-lbl">GitHub Projects, Backlogs &amp; LLM Automation</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-val">Specialization</span>
-                <span class="highlight-lbl">Enemy AI, Combat Loops &amp; Edge-Case QA</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+  <section class="band blood" id="bloodsmith"><div class="in">
+    <button class="play" type="button" data-video="assets/videos/bloodsmith-showcase.mp4" aria-label="Play video: Bloodsmith showcase"><img src="assets/images/bloodsmith-header.jpg" alt="Bloodsmith key art: the game's title beside a hooded stone statue"><span>Play showcase</span></button>
+    <div>
+      <h2>Bloodsmith, a dark fantasy action game on Steam</h2>
+      <p>I worked remotely for the studio ACEDIA as a gameplay programmer, covering enemy AI, combat abilities, traversal and UMG interfaces.</p>
+      <p>I also tested combat, hit reactions, mantling and vaulting, documented bugs, and checked fixes with senior developers.</p>
+      <div class="row"><a class="btn go" href="https://store.steampowered.com/app/3113350/Bloodsmith/" target="_blank" rel="noopener noreferrer">View on Steam</a></div>
+    </div>
+    <dl class="facts">
+      <div><dt>14+</dt><dd>enemy types run by one Behavior Tree setup I built</dd></div>
+      <div><dt>8</dt><dd>Blackboard variables behind all of that logic</dd></div>
+      <div><dt>40 to 90 FPS</dt><dd>on an RTX 2060, from a team optimisation effort I contributed to</dd></div>
+    </dl>
+  </div></section>
 
-    <!-- SECTION 1: Featured Studio Production (Bloodsmith by Studio ACEDIA) -->
-    <section id="commercial-work" class="portfolio-section commercial-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Commercial Studio Work</span>
-          <h2 class="section-title">Bloodsmith — Studio ACEDIA</h2>
-          <p class="section-subtitle">
-            Professional game development contribution with studio <strong>ACEDIA</strong> on the dark fantasy action RPG <strong>Bloodsmith</strong>, published on Steam.
-          </p>
-        </div>
+  <section class="band" id="experience"><div class="in">
+    <h2>Experience</h2>
+    <div class="jobs">
+      <article><div><h3>ACEDIA</h3><p>Unreal Engine Developer (Gameplay Programmer), remote</p><p>Dec 2025 – Nov 2026</p></div>
+        <ul><li>Enemy AI with Behavior Trees, Blackboards and EQS</li><li>Enemy spawners in C++ and combat abilities with GAS</li><li>Traversal mechanics and modular UMG interfaces</li><li>Technical QA and bug tracking in GitHub Projects and Trello</li></ul></article>
+      <article><div><h3>Intelligency IT Solutions</h3><p>Junior Unreal Engine Developer</p><p>Jan 2023 – Oct 2025</p></div>
+        <ul><li>Multiplayer VR simulators for Meta Quest 2 and 3</li><li>Sole developer on a client project for almost a year</li><li>Offline multiplayer, saved data, AI, 3D menus and bHaptics support</li><li>Optimisation to keep the game smooth on the headset</li></ul></article>
+    </div>
+  </div></section>
 
-        <article class="featured-studio-card">
-          <div class="featured-card-grid">
-            <!-- Left: Video Player linking directly to Steam -->
-            <div class="featured-media-col">
-              <a href="https://store.steampowered.com/app/3113350/Bloodsmith/" target="_blank" rel="noopener noreferrer" class="video-steam-link" title="Play Bloodsmith on Steam">
-                <div class="tight-video-wrap">
-                  <video autoplay muted playsinline loop preload="auto" poster="assets/images/bloodsmith-header.jpg">
-                    <source src="assets/videos/bloodsmith-showcase.mp4" type="video/mp4">
-                    Your browser does not support the video tag.
-                  </video>
-                  <div class="video-steam-badge">
-                    <svg class="steam-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                      <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.029 4.524 4.524s-2.03 4.524-4.524 4.524h-.105l-4.076 2.811c0 .052.005.105.005.158 0 1.876-1.522 3.4-3.4 3.4-1.641 0-3.007-1.164-3.332-2.706L.438 15.025C1.583 20.198 6.326 24 11.979 24c6.627 0 12-5.373 12-12S18.605 0 11.979 0zM7.54 18.215c-.297.433-.787.717-1.343.717-.9 0-1.632-.731-1.632-1.633 0-.584.307-1.096.772-1.385l2.257.933c-.007.478-.054.945-.054.968v.4zm8.4-9.305c0-1.657-1.343-3-3-3s-3 1.343-3 3 1.343 3 3 3 3-1.343 3-3zm-5.25 0c0-1.242 1.008-2.25 2.25-2.25s2.25 1.008 2.25 2.25-1.008 2.25-2.25 2.25-1.008-2.25-2.25z"/>
-                    </svg>
-                    <span>View on Steam &#8599;</span>
-                  </div>
-                </div>
-              </a>
-            </div>
-
-            <!-- Right: Content Column starting at top aligned with media -->
-            <div class="featured-content-col">
-              <div class="project-meta">
-                <span class="meta-tag tag-studio">Studio: ACEDIA</span>
-                <span class="meta-tag tag-accent">Title: Bloodsmith</span>
-                <span class="meta-tag tag-steam">On Steam</span>
-                <span class="meta-tag">Completed Contribution</span>
-              </div>
-
-              <h3 class="featured-project-heading">Bloodsmith &mdash; Studio ACEDIA</h3>
-              <p class="project-summary">
-                During my tenure at game studio <strong>ACEDIA</strong>, I contributed as a Technical Developer and QA Tester for <strong>Bloodsmith</strong>, a dark fantasy action title powered by Unreal Engine. My focus was split between building core AI frameworks and ensuring a glitch-free, responsive game feel.
-              </p>
-
-              <!-- Mandatory AI technical scope sentence -->
-              <div class="technical-scope-box">
-                <h4 class="scope-heading">Artificial Intelligence Architecture</h4>
-                <p class="scope-text">
-                  Developed a structured Behavior Tree utilizing 8 variables to manage logic for over 14 distinct enemy types.
-                </p>
-              </div>
-
-              <!-- Collapsible Full Technical Details (opens above bottom buttons) -->
-              <div id="bloodsmith-details" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint">
-                      <strong>Rigorous QA Testing:</strong> Manually tested and validated fast-paced combat loops, hit reactions, and advanced traversal systems (mantling and vaulting), identifying logic errors and collision issues.
-                    </div>
-                    <div class="keypoint">
-                      <strong>Bug Tracking &amp; Collaboration:</strong> Systematically documented and categorized bugs, collaborating directly with senior developers to prioritize fixes and verify resolutions.
-                    </div>
-                    <div class="keypoint">
-                      <strong>Unreal Engine Blueprints:</strong> Engineered complete enemy perception loops, threat detection, attack windows, and state transitions using modular Blueprint nodes and Blackboard data.
-                    </div>
-                    <div class="keypoint">
-                      <strong>Performance Optimization:</strong> Designed AI ticking and sight evaluation to run efficiently across multi-enemy encounter scenarios.
-                    </div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unreal Engine 5</span>
-                    <span>Blueprints (Primary)</span>
-                    <span>C++ Integration</span>
-                    <span>Behavior Trees</span>
-                    <span>Technical QA</span>
-                    <span>Bug Tracking (GitHub Projects)</span>
-                    <span>Collision &amp; Traversal QA</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Button Toolbar with "View More / Hide Description" Toggle placed at the BOTTOM -->
-              <div class="featured-actions-row">
-                <a href="https://store.steampowered.com/app/3113350/Bloodsmith/" target="_blank" rel="noopener noreferrer" class="btn btn-steam">
-                  <svg class="steam-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                    <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.029 4.524 4.524s-2.03 4.524-4.524 4.524h-.105l-4.076 2.811c0 .052.005.105.005.158 0 1.876-1.522 3.4-3.4 3.4-1.641 0-3.007-1.164-3.332-2.706L.438 15.025C1.583 20.198 6.326 24 11.979 24c6.627 0 12-5.373 12-12S18.605 0 11.979 0zM7.54 18.215c-.297.433-.787.717-1.343.717-.9 0-1.632-.731-1.632-1.633 0-.584.307-1.096.772-1.385l2.257.933c-.007.478-.054.945-.054.968v.4zm8.4-9.305c0-1.657-1.343-3-3-3s-3 1.343-3 3 1.343 3 3 3 3-1.343 3-3zm-5.25 0c0-1.242 1.008-2.25 2.25-2.25s2.25 1.008 2.25 2.25-1.008 2.25-2.25 2.25-1.008-2.25-2.25z"/>
-                  </svg>
-                  <span>View on Steam</span>
-                </a>
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('bloodsmith-details', this)">
-                  <span class="btn-text">View More Description</span>
-                  <span class="btn-arrow">&#9660;</span>
-                </button>
-              </div>
-            </div>
+  <section class="band work" id="projects"><div class="in">
+    <h2>Projects</h2>
+    <div class="row filter" role="group" aria-label="Filter projects"><button type="button" data-f="all" aria-pressed="true">All 10</button><button type="button" data-f="ue" aria-pressed="false">Unreal Engine</button><button type="button" data-f="uefn" aria-pressed="false">Fortnite (UEFN)</button><button type="button" data-f="unity" aria-pressed="false">Unity</button></div>
+    <div class="grid">
+        <article data-c="ue">
+          <button class="play" type="button" data-video="assets/videos/drone-vr-game.mp4" aria-label="Play video: Drone Destruction Prototype"><img src="assets/images/project-thumbnails/drone_vr_game_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>Drone Destruction Prototype</h3>
+            <p class="kit">Unreal Engine 5.4, Blueprints</p>
+            <p>A drone you fly with keyboard and mouse on PC. It breaks apart and damages what it hits on impact.</p>
+            <details><summary>What I built</summary><ul><li>Input tested repeatedly for smooth, reliable control</li><li>Impact effects with particles, camera shake and radial damage</li></ul></details>
           </div>
         </article>
-      </div>
-    </section>
-
-    <!-- SECTION 2: Personal Projects & Interactive Gameplay Prototypes -->
-    <section id="personal-projects" class="portfolio-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Interactive Portfolio</span>
-          <h2 class="section-title">Personal Projects &amp; Prototypes</h2>
-          <p class="section-subtitle">
-            Hands-on gameplay mechanics, multiplayer VR simulations, UEFN games, and system prototypes built in Unreal Engine and Unity.
-          </p>
-        </div>
-
-        <!-- Category Filter Tabs -->
-        <div class="category-tabs" role="tablist">
-          <button class="cat-tab active" onclick="filterCategory('all', this)">All Projects (10)</button>
-          <button class="cat-tab" onclick="filterCategory('ue', this)">Unreal Engine &amp; VR</button>
-          <button class="cat-tab" onclick="filterCategory('uefn', this)">UEFN (Fortnite Creative)</button>
-          <button class="cat-tab" onclick="filterCategory('unity', this)">Unity Projects</button>
-          <button class="cat-tab" onclick="filterCategory('env', this)">Environments</button>
-        </div>
-
-        <!-- Personal Projects Grid -->
-        <div class="projects-grid" id="projectsContainer">
-
-          <!-- 2. VR Drone Destruction Prototype -->
-          <article class="project-card" data-category="ue">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/drone_vr_game_1.webp" preload="metadata">
-                  <source src="assets/videos/drone-vr-game.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">UE 5.4</span>
-                <span class="meta-tag">VR Prototype</span>
-                <span class="meta-tag">Destruction Mechanic</span>
-              </div>
-              <h3 class="project-title">VR Drone Destruction Prototype</h3>
-              <p class="project-summary">
-                A kamikaze drone VR prototype engineered in Unreal Engine 5.4. Features intuitive 6-DOF drone movement, collision detection, and impact self-destruction triggers.
-              </p>
-              <div id="proj-drone" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Testing Note:</strong> Iteratively tested dual input systems (VR motion controller vs. keyboard overrides) to ensure seamless transitions and reliable collision matrices upon impact.</div>
-                    <div class="keypoint"><strong>Dual Input Systems:</strong> Supports both VR motion controller piloting and keyboard keybind overrides with clean input mapping.</div>
-                    <div class="keypoint"><strong>Impact FX:</strong> Custom particle emitters, screen shake, and radial damage radius upon collision.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unreal Engine 5.4</span>
-                    <span>Blueprints</span>
-                    <span>6-DOF Flight</span>
-                    <span>Collision Matrices</span>
-                    <span>Input Testing</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-drone', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 3. Jump Spirit — Multiplayer Parkour -->
-          <article class="project-card" data-category="ue">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/parkour_2_1.webp" preload="metadata">
-                  <source src="assets/videos/parkour-mechanics-showcase.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">Multiplayer</span>
-                <span class="meta-tag">Parkour Locomotion</span>
-                <span class="meta-tag tag-qa">Network QA</span>
-              </div>
-              <h3 class="project-title">Jump Spirit &mdash; Multiplayer Parkour</h3>
-              <p class="project-summary">
-                A third-person multiplayer parkour project focused on high-speed traversal, movement momentum, ledge climbing, and replicated obstacle navigation.
-              </p>
-              <div id="proj-parkour" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Network Testing:</strong> Conducted extensive network stability and replication testing to ensure authoritative server positioning and smooth client-side prediction during high-speed jumping and vaulting.</div>
-                    <div class="keypoint"><strong>Locomotion State Machine:</strong> Dynamic wall-running, vaulting, and slide mechanics with root-motion blending.</div>
-                    <div class="keypoint"><strong>Multiplayer Synchronization:</strong> Authoritative network positioning and client prediction for smooth jumping feel.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unreal Engine</span>
-                    <span>Network Replication</span>
-                    <span>Animation Blueprints</span>
-                    <span>Network QA</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-parkour', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4. Bot Fight Game -->
-          <article class="project-card" data-category="ue">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/drone__1.webp" preload="metadata">
-                  <source src="assets/videos/drone-bot-game.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">Combat Systems</span>
-                <span class="meta-tag">AI Spawning</span>
-                <span class="meta-tag">MetaSounds</span>
-              </div>
-              <h3 class="project-title">Bot Fight Game</h3>
-              <p class="project-summary">
-                A third-person combat prototype built in Unreal Engine 5.4, featuring projectile ballistics, flying bot enemies, trigger-based encounter waves, dynamic crosshairs, and MetaSound audio.
-              </p>
-              <div id="proj-botfight" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Dynamic Pacing:</strong> Spatial threat evaluation, flying enemy attack passes, and procedural hit reactions.</div>
-                    <div class="keypoint"><strong>Audio Design:</strong> MetaSounds procedural weapon discharges and reactive combat stingers.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unreal Engine 5.4</span>
-                    <span>Blueprints</span>
-                    <span>MetaSounds</span>
-                    <span>AI Spawner</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-botfight', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 5. Dungeon Scape (C++) -->
-          <article class="project-card" data-category="ue">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/dungeon_escape_1.webp" preload="metadata">
-                  <source src="assets/videos/dungeon-escape.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">C++ Gameplay</span>
-                <span class="meta-tag">Unreal Engine</span>
-                <span class="meta-tag">Systems Programming</span>
-              </div>
-              <h3 class="project-title">Dungeon Scape</h3>
-              <p class="project-summary">
-                A code-focused Unreal Engine project implemented in C++, centering on dungeon-crawler mechanics, custom actor components, trigger volumes, and gameplay architecture.
-              </p>
-              <div id="proj-dungeon" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>C++ Architecture:</strong> Custom UActorComponent implementations for interactive doors, pressure plates, and environmental puzzles.</div>
-                    <div class="keypoint"><strong>Blueprint Exposure:</strong> Clean UPROPERTY and UFUNCTION bindings allowing game designers to configure puzzle logic.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>C++</span>
-                    <span>Unreal Engine</span>
-                    <span>Actor Components</span>
-                    <span>Gameplay Framework</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-dungeon', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 6. Beam Blaster -->
-          <article class="project-card" data-category="ue">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/beam_blaster_1.webp" preload="metadata">
-                  <source src="assets/videos/beam-blaster.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">Arcade Gameplay</span>
-                <span class="meta-tag">Survival</span>
-                <span class="meta-tag">Blueprints</span>
-              </div>
-              <h3 class="project-title">Beam Blaster</h3>
-              <p class="project-summary">
-                An arcade-style Unreal Engine prototype where the player navigates through the sky, dodges procedural laser beams, and gathers collectibles under time pressure.
-              </p>
-              <div id="proj-beam" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Survival Mechanics:</strong> Procedural hazard velocity scaling, scoring multipliers, and real-time collision detection.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unreal Engine</span>
-                    <span>Gameplay Blueprints</span>
-                    <span>Arcade Mechanics</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-beam', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 7. UEFN Racing -->
-          <article class="project-card" data-category="uefn">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/uefn-racing_1.webp" preload="metadata">
-                  <source src="assets/videos/uefn-racing.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">UEFN</span>
-                <span class="meta-tag">Racing</span>
-                <span class="meta-tag">Multiplayer</span>
-              </div>
-              <h3 class="project-title">UEFN Competitive Racing</h3>
-              <p class="project-summary">
-                A high-speed racing experience built inside Unreal Editor for Fortnite (UEFN) with custom modular track geometry, automated checkpoints, and competitive multiplayer lap logic.
-              </p>
-              <div id="proj-uefnrace" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Track Design:</strong> Level flow optimized for high vehicle speeds with elevation variations and barrier collision.</div>
-                    <div class="keypoint"><strong>Device Logic:</strong> Checkpoint triggers, lap telemetry, and match countdown timers.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>UEFN</span>
-                    <span>Fortnite Creative Devices</span>
-                    <span>Track Design</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-uefnrace', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 8. 4v4 Box Fight & 1v1 Arena -->
-          <article class="project-card" data-category="uefn">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/uefn_4v4_1.webp" preload="metadata">
-                  <source src="assets/videos/uefn-4v4.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">UEFN</span>
-                <span class="meta-tag">Box Fight</span>
-                <span class="meta-tag">Competitive</span>
-              </div>
-              <h3 class="project-title">4v4 Box Fight &amp; Ability Arena</h3>
-              <p class="project-summary">
-                Competitive multiplayer combat maps in UEFN featuring team barrier systems, automated item spawners, round start timers, and structured match controllers.
-              </p>
-              <div id="proj-boxfight" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Competitive Flow:</strong> Precise round countdowns, elimination tracking, and automatic loadout grants.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>UEFN</span>
-                    <span>Match Flow Devices</span>
-                    <span>Team Barriers</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-boxfight', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 9. Fall Guys Style Obstacle Game -->
-          <article class="project-card" data-category="uefn">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/fallguys_1.webp" preload="metadata">
-                  <source src="assets/videos/fallguys.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">UEFN</span>
-                <span class="meta-tag">Platforming</span>
-                <span class="meta-tag">Obstacle Course</span>
-              </div>
-              <h3 class="project-title">Fall Guys Style Obstacle Course</h3>
-              <p class="project-summary">
-                A party platforming obstacle course game created in UEFN with rotating hazards, moving platforms, timing challenges, and competitive multiplayer race flow.
-              </p>
-              <div id="proj-fallguys" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Level Pacing:</strong> Designed player density funnels, obstacle frequencies, and checkpoint respawn sequences.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>UEFN</span>
-                    <span>Level Design</span>
-                    <span>Hazard Mechanics</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-fallguys', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 10. Local Multiplayer Vehicle Dodging Game -->
-          <article class="project-card" data-category="unity">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/unity1_1.webp" preload="metadata">
-                  <source src="assets/videos/unity-car-dodge.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">Unity</span>
-                <span class="meta-tag">C# Scripting</span>
-                <span class="meta-tag">Split Screen</span>
-              </div>
-              <h3 class="project-title">2-Player Vehicle Dodging Game</h3>
-              <p class="project-summary">
-                A local 2-player multiplayer vehicle game built in Unity using C#. Features dual split-screen camera viewports, dynamic obstacle spawning, and custom input mapping.
-              </p>
-              <div id="proj-unity1" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Input Manager:</strong> Built split-keyboard dual axis controls with distinct player car physics handlers.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unity</span>
-                    <span>C#</span>
-                    <span>Split Screen</span>
-                    <span>Physics 2D/3D</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-unity1', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- 11. Cinematic Environment & Forest River Valley -->
-          <article class="project-card" data-category="env">
-            <div class="project-media">
-              <div class="tight-video-wrap">
-                <video autoplay muted playsinline loop poster="assets/images/project-thumbnails/uefn_enivornment_1.webp" preload="metadata">
-                  <source src="assets/videos/uefn-environment.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-            <div class="project-details">
-              <div class="project-meta">
-                <span class="meta-tag tag-accent">Environment Art</span>
-                <span class="meta-tag">Lighting</span>
-                <span class="meta-tag">Unreal Engine</span>
-              </div>
-              <h3 class="project-title">Cinematic Environment &amp; River Valley</h3>
-              <p class="project-summary">
-                Atmospheric environment showcases focused on mood, natural composition, volumetric lighting, and realistic world-building presentation.
-              </p>
-              <div id="proj-env" class="expandable-details-panel">
-                <div class="expandable-inner">
-                  <div class="project-keypoints">
-                    <div class="keypoint"><strong>Atmospheric Lighting:</strong> Utilized Lumen global illumination and volumetric fog passes to construct cinematic depth.</div>
-                  </div>
-                  <div class="tech-stack-tags">
-                    <span>Unreal Engine</span>
-                    <span>Lumen Lighting</span>
-                    <span>Environment Composition</span>
-                  </div>
-                </div>
-              </div>
-              <div class="project-actions-row">
-                <button type="button" class="btn btn-outline btn-toggle-desc" onclick="toggleDetails('proj-env', this)">
-                <span class="btn-text">View More Description</span>
-                <span class="btn-arrow">▼</span>
-              </button>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Skills Section -->
-    <section id="skills" class="skills-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Capabilities</span>
-          <h2 class="section-title">Technical Expertise</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-card primary-card">
-            <div class="skill-icon">🎮</div>
-            <h3>Gameplay Development</h3>
-            <p>
-              Unreal Engine 5, Blueprints (Primary), C++ (Supporting), Behavior Trees &amp; Blackboards, VR Mechanics, Offline Multiplayer.
-            </p>
+        <article data-c="ue">
+          <button class="play" type="button" data-video="assets/videos/parkour-mechanics-showcase.mp4" aria-label="Play video: Jump Spirit: multiplayer parkour"><img src="assets/images/project-thumbnails/parkour_2_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>Jump Spirit: multiplayer parkour</h3>
+            <p class="kit">Unreal Engine, network replication</p>
+            <p>Third-person multiplayer parkour built around speed, momentum and ledge climbing.</p>
+            <details><summary>What I built</summary><ul><li>Wall-running, vaulting and sliding in a locomotion state machine</li><li>Server-authoritative movement with client prediction</li><li>Replication tested during fast jumps and vaults</li></ul></details>
           </div>
-
-          <div class="skill-card">
-            <div class="skill-icon">🧪</div>
-            <h3>Technical QA &amp; Testing</h3>
-            <p>
-              Rigorous Manual Testing, Edge-Case Identification, Bug Documentation, Gameplay Balancing, Network Replication Testing.
-            </p>
+        </article>
+        <article data-c="ue">
+          <button class="play" type="button" data-video="assets/videos/drone-bot-game.mp4" aria-label="Play video: Bot Fight Game"><img src="assets/images/project-thumbnails/drone__1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>Bot Fight Game</h3>
+            <p class="kit">Unreal Engine 5.4, Blueprints, MetaSounds</p>
+            <p>Third-person combat prototype with flying bots, trigger-based waves and a dynamic crosshair.</p>
+            <details><summary>What I built</summary><ul><li>Flying enemies that make attack passes and react to hits</li><li>Weapon audio built in MetaSounds</li></ul></details>
           </div>
-
-          <div class="skill-card">
-            <div class="skill-icon">🛠️</div>
-            <h3>Project Management &amp; Tools</h3>
-            <p>
-              GitHub Projects &amp; Backlogs, Git Version Control, Trello, LLM/AI Tools (ChatGPT, CapsuleHub) for workflow automation and content evaluation.
-            </p>
+        </article>
+        <article data-c="ue">
+          <button class="play" type="button" data-video="assets/videos/dungeon-escape.mp4" aria-label="Play video: Dungeon Scape"><img src="assets/images/project-thumbnails/dungeon_escape_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>Dungeon Scape</h3>
+            <p class="kit">Unreal Engine, C++</p>
+            <p>Dungeon crawler mechanics in C++, built from custom Actor Components.</p>
+            <details><summary>What I built</summary><ul><li>Components for doors, pressure plates and puzzles</li><li>Settings exposed to designers in the editor</li></ul></details>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section (Rendered ONCE above Footer) -->
-    <section id="contact" class="contact-section">
-      <div class="container contact-container">
-        <div class="contact-card">
-          <span class="section-tag">Contact</span>
-          <h2 class="contact-title">Let's work together</h2>
-          <p class="contact-lead">
-            Do you have a project in mind? Let's connect and get in touch.
-          </p>
-          <div class="contact-details">
-            <a href="mailto:muzammiliftikhar24@gmail.com" class="contact-item">
-              <span class="contact-icon">✉</span>
-              <span class="contact-text">muzammiliftikhar24@gmail.com</span>
-            </a>
-            <a href="https://www.linkedin.com/in/muzammili1/" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="contact-icon">🔗</span>
-              <span class="contact-text">linkedin.com/in/muzammili1</span>
-            </a>
-            <a href="https://github.com/MuzammilIftikhar-1" target="_blank" rel="noopener noreferrer" class="contact-item">
-              <span class="contact-icon">💻</span>
-              <span class="contact-text">github.com/MuzammilIftikhar-1</span>
-            </a>
+        </article>
+        <article data-c="ue">
+          <button class="play" type="button" data-video="assets/videos/beam-blaster.mp4" aria-label="Play video: Beam Blaster"><img src="assets/images/project-thumbnails/beam_blaster_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>Beam Blaster</h3>
+            <p class="kit">Unreal Engine, Blueprints</p>
+            <p>Arcade survival: fly through the sky, dodge laser beams and collect items against the clock.</p>
+            <details><summary>What I built</summary><ul><li>Hazard speed that scales up over time</li><li>Score multipliers and collision detection</li></ul></details>
           </div>
-          <div class="contact-actions">
-            <a href="mailto:muzammiliftikhar24@gmail.com" class="btn btn-primary">Send an Email</a>
-            <a href="assets/docs/Muzammil_Iftikhar_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View Resume</a>
-            <a href="https://www.linkedin.com/in/muzammili1/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Connect on LinkedIn</a>
-            <a href="https://github.com/MuzammilIftikhar-1" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View GitHub</a>
+        </article>
+        <article data-c="uefn">
+          <button class="play" type="button" data-video="assets/videos/uefn-racing.mp4" aria-label="Play video: UEFN Competitive Racing"><img src="assets/images/project-thumbnails/uefn-racing_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>UEFN Competitive Racing</h3>
+            <p class="kit">UEFN, Creative devices</p>
+            <p>A multiplayer race track for Fortnite with modular track pieces and lap logic.</p>
+            <details><summary>What I built</summary><ul><li>Track laid out for high speed and height changes</li><li>Checkpoints, lap tracking and countdown timers</li></ul></details>
           </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Site Footer -->
-  <footer class="site-footer">
-    <div class="container footer-container">
-      <p class="footer-copy">&copy; 2026 Muzammil Iftikhar. All rights reserved.</p>
-      <div class="footer-links">
-        <a href="https://www.linkedin.com/in/muzammili1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/MuzammilIftikhar-1" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#hero">Back to top &uarr;</a>
-      </div>
+        </article>
+        <article data-c="uefn">
+          <button class="play" type="button" data-video="assets/videos/uefn-4v4.mp4" aria-label="Play video: 4v4 Box Fight and Ability Arena"><img src="assets/images/project-thumbnails/uefn_4v4_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>4v4 Box Fight and Ability Arena</h3>
+            <p class="kit">UEFN, match flow devices</p>
+            <p>Team combat maps for Fortnite with barriers, item spawners and round timers.</p>
+            <details><summary>What I built</summary><ul><li>Round countdowns and elimination tracking</li><li>Automatic loadouts for each team</li></ul></details>
+          </div>
+        </article>
+        <article data-c="uefn">
+          <button class="play" type="button" data-video="assets/videos/fallguys.mp4" aria-label="Play video: Party obstacle course"><img src="assets/images/project-thumbnails/fallguys_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>Party obstacle course</h3>
+            <p class="kit">UEFN, level design</p>
+            <p>A Fall Guys style race for Fortnite with rotating hazards and moving platforms.</p>
+            <details><summary>What I built</summary><ul><li>Obstacles paced to spread players out</li><li>Checkpoints and respawns</li></ul></details>
+          </div>
+        </article>
+        <article data-c="unity">
+          <button class="play" type="button" data-video="assets/videos/unity-car-dodge.mp4" aria-label="Play video: 2-Player Vehicle Dodging Game"><img src="assets/images/project-thumbnails/unity1_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>2-Player Vehicle Dodging Game</h3>
+            <p class="kit">Unity, C#</p>
+            <p>Local two-player driving game with split screen and obstacles that spawn as you go.</p>
+            <details><summary>What I built</summary><ul><li>Separate controls for two players on one keyboard</li><li>Physics handling for each car</li></ul></details>
+          </div>
+        </article>
+        <article data-c="ue">
+          <button class="play" type="button" data-video="assets/videos/uefn-environment.mp4" aria-label="Play video: River valley environment"><img src="assets/images/project-thumbnails/uefn_enivornment_1.webp" alt="" loading="lazy"><span>Play</span></button>
+          <div>
+            <h3>River valley environment</h3>
+            <p class="kit">Unreal Engine, Lumen</p>
+            <p>Environment showcase focused on mood, natural composition and lighting.</p>
+            <details><summary>What I built</summary><ul><li>Lumen global illumination and volumetric fog for depth</li></ul></details>
+          </div>
+        </article>
     </div>
-  </footer>
+  </div></section>
 
-  <!-- Interactive Scripts -->
-  <script>
-    // Toggle Description expand/collapse
-    function toggleDetails(panelId, btn) {
-      const panel = document.getElementById(panelId);
-      if (!panel) return;
-      const isExpanded = panel.classList.contains('is-open');
-      const btnText = btn.querySelector('.btn-text');
-      const btnArrow = btn.querySelector('.btn-arrow');
+  <section class="band" id="services"><div class="in">
+    <h2>What I can build for you</h2>
+    <div class="skills">
+      <div><h3>Gameplay features</h3><p>Combat, movement, abilities and interfaces, as a prototype or inside your existing Unreal project.</p><p class="kit">Blueprints (main strength), C++ (supporting), GAS, UMG</p></div>
+      <div><h3>Enemy AI</h3><p>Enemies that patrol, notice, chase and attack, set up so your team can add new types.</p><p class="kit">Behavior Trees, Blackboards, EQS, AI Perception</p></div>
+      <div><h3>VR applications</h3><p>Training simulators and games for Meta Quest, with hand interaction, multiplayer and haptics.</p><p class="kit">Meta Quest 2 and 3, VR Expansion Plugin, bHaptics, Steam SDK</p></div>
+      <div><h3>Testing and optimisation</h3><p>Manual testing, clear bug reports and profiling to find what slows a game down.</p><p class="kit">Unreal Insights, CSV profiling, Git, Perforce, GitHub Projects, Trello</p></div>
+    </div>
+  </div></section>
 
-      if (isExpanded) {
-        panel.classList.remove('is-open');
-        btn.classList.remove('is-active');
-        if (btnText) btnText.textContent = 'View More Description';
-        if (btnArrow) btnArrow.innerHTML = '&#9660;';
-      } else {
-        panel.classList.add('is-open');
-        btn.classList.add('is-active');
-        if (btnText) btnText.textContent = 'Hide Description';
-        if (btnArrow) btnArrow.innerHTML = '&#9650;';
-      }
-    }
+  <section class="band about" id="about"><div class="in">
+    <img src="assets/images/profile.jpg" alt="Muzammil Iftikhar" loading="lazy">
+    <div>
+      <h2>About me</h2>
+      <p>I am a game developer based in Leiria, Portugal. I enjoy working out how enemies think, how a fight should feel, and how to make a player believe in a VR world.</p>
+      <p>My professional work covers two sides of games. At Intelligency, I built multiplayer VR simulators for Meta Quest. I started in a team of three and then carried a client project on my own for almost a year. At ACEDIA, I worked remotely on Bloodsmith, building enemy AI and combat features and testing them with the team.</p>
+      <p>I usually start with a quick Blueprint prototype, see how it plays, then rebuild it in clean, modular parts that are easy to change later. I track tasks and bugs in GitHub Projects and use AI tools to speed up routine work and C++.</p>
+      <p>In my own time I have made Unreal prototypes, Fortnite maps and a small Unity game. I hold a Bachelor's in Game Design and Production and am now studying for a Master's in Digital Games Development at the Polytechnic Institute of Leiria.</p>
+      <dl><dt>Focus</dt><dd>Gameplay, enemy AI and VR in Unreal Engine</dd><dt>Languages</dt><dd>English (C1), Urdu (native), Portuguese (A1)</dd></dl>
+    </div>
+  </div></section>
 
-    // Category Filter for Personal Projects
-    function filterCategory(cat, btn) {
-      document.querySelectorAll('.cat-tab').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const cards = document.querySelectorAll('#projectsContainer .project-card');
-      cards.forEach(card => {
-        const itemCat = card.getAttribute('data-category');
-        if (cat === 'all' || itemCat === cat) {
-          card.style.display = '';
-        } else {
-          card.style.display = 'none';
-        }
-      });
-    }
-    // Intersection Observer for 60FPS battery & data optimized video playback
-    if ('IntersectionObserver' in window) {
-      const videoObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          const video = entry.target;
-          if (entry.isIntersecting) {
-            video.play().catch(() => {});
-          } else {
-            video.pause();
-          }
-        });
-      }, { threshold: 0.2 });
-
-      document.querySelectorAll('video').forEach(v => videoObserver.observe(v));
-    }
-  </script>
-
+  <section class="band end" id="contact"><div class="in">
+    <h2>Have a role or project for me?</h2>
+    <a class="mail" href="mailto:muzammiliftikhar24@gmail.com">muzammiliftikhar24@gmail.com</a>
+    <div class="row"><a class="btn" href="assets/docs/Muzammil_Iftikhar_Resume.pdf" target="_blank" rel="noopener noreferrer">View resume</a><a class="btn" href="https://www.linkedin.com/in/muzammili1/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/MuzammilIftikhar-1" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+  </div></section>
+</main>
+<footer><div class="in"><span>© 2027 Muzammil Iftikhar</span><a href="#main">Back to top</a></div></footer>
+<script src="js/site.js?v=3"></script>
 </body>
 </html>
